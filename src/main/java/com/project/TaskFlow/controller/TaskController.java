@@ -16,7 +16,17 @@ import org.springframework.web.bind.annotation.RestController;
 import com.project.TaskFlow.model.Task;
 import com.project.TaskFlow.service.TaskService;
 
-@CrossOrigin(origins = "https://task-flow-frontend-iota-nine.vercel.app/")
+@CrossOrigin(
+	    origins = "https://task-flow-frontend-iota-nine.vercel.app",
+	    allowedHeaders = "*",
+	    methods = {
+	        org.springframework.web.bind.annotation.RequestMethod.GET,
+	        org.springframework.web.bind.annotation.RequestMethod.POST,
+	        org.springframework.web.bind.annotation.RequestMethod.PUT,
+	        org.springframework.web.bind.annotation.RequestMethod.DELETE,
+	        org.springframework.web.bind.annotation.RequestMethod.OPTIONS
+	    }
+	)
 @RestController
 @RequestMapping("/api")
 public class TaskController {
