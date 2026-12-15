@@ -16,7 +16,7 @@ import org.springframework.web.bind.annotation.RestController;
 import com.project.TaskFlow.model.Task;
 import com.project.TaskFlow.service.TaskService;
 
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = "https://task-flow-frontend-iota-nine.vercel.app/")
 @RestController
 @RequestMapping("/api")
 public class TaskController {
